@@ -1,9 +1,9 @@
-:HL["/_next/static/media/07d50ae4eb9c6b1f-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/73efb3909280ba0a-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/8728008480482bc3-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/8d4b5925a4878f79-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/8ed3ccaabb5fe68e-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/af88f2072b1b4fc9-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/css/617cc5dcbe368179.css","style"]
+:HL["/merakli-tohum-demo/_next/static/chunks/11u22057hoc87.css","style"]
+:HL["/merakli-tohum-demo/_next/static/media/2f00a4ea39d11ce3-s.p.2-tm1hd6edjge.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/merakli-tohum-demo/_next/static/media/4032351b19cb998e-s.p.19g-lkcx7iw64.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/merakli-tohum-demo/_next/static/media/6e7755c9813efd51-s.p.0pan85mumqyf3.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/merakli-tohum-demo/_next/static/media/b615dfc46d0472ba-s.p.07wt1b-68kohk.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/merakli-tohum-demo/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/merakli-tohum-demo/_next/static/media/ccec9650a2860370-s.p.1n39pr48h_zbv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":128}]]
-0:{"b":"GQjQ2sclfLD9GukA0EQNq","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"tdDQQN92W_G8uJEMCr7mY","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
