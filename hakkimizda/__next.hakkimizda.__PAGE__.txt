@@ -1,0 +1,33 @@
+2:"$Sreact.fragment"
+3:I[1444,[],""]
+4:I[7906,[],""]
+9:"static/chunks/c15bf2b0-b50f5a2e77919039.js"
+a:"static/chunks/588-6f4ad555269e5719.js"
+b:"static/chunks/637-11dcf6d66f23e014.js"
+c:"static/chunks/585-b550d0c399718bab.js"
+d:"static/chunks/app/hakkimizda/page-52b1bbd245917913.js"
+e:I[1335,["592","$9","588","$a","637","$b","585","$c","384","$d"],"default"]
+f:I[4132,["592","$9","588","$a","637","$b","585","$c","384","$d"],"default"]
+10:I[6211,["592","$9","588","$a","637","$b","585","$c","384","$d"],"default"]
+11:I[5665,["592","$9","588","$a","637","$b","585","$c","384","$d"],"default"]
+12:I[1777,[],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[1777,[],"$16"]
+18:"MetadataBoundary"
+19:I[1777,[],"$18"]
+1a:I[5700,[],"IconMark"]
+6:X
+6:C
+7:X
+8:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"id":"main-content","className":"flex-1","children":[["$","$Le",null,{"title":"Hakkımızda","heading":"Her çocukla yeni bir keşif.","description":"Her çocuğun merakına alan açıyoruz. Oyun, merak ve sevgiyle şekillenen dünyamızı yakından tanıyın."}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}]]}],null,["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$7"}}]]
+1:[["children",{"s":"hakkimizda","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Meraklı Tohum Anaokulu"}],["$","meta","1",{"name":"description","content":"Meraklı Tohum Anaokulunda 3–6 yaş çocuklar oyunla öğrenir, merakla keşfeder ve birlikte büyür."}],["$","meta","2",{"property":"og:title","content":"Meraklı Tohum Anaokulu"}],["$","meta","3",{"property":"og:description","content":"Meraklı Tohum Anaokulunda 3–6 yaş çocuklar oyunla öğrenir, merakla keşfeder ve birlikte büyür."}],["$","meta","4",{"property":"og:site_name","content":"Meraklı Tohum Anaokulu"}],["$","meta","5",{"property":"og:locale","content":"tr_TR"}],["$","meta","6",{"property":"og:type","content":"website"}],["$","meta","7",{"name":"twitter:card","content":"summary"}],["$","meta","8",{"name":"twitter:title","content":"Meraklı Tohum Anaokulu"}],["$","meta","9",{"name":"twitter:description","content":"Meraklı Tohum Anaokulunda 3–6 yaş çocuklar oyunla öğrenir, merakla keşfeder ve birlikte büyür."}],["$","link","10",{"rel":"icon","href":"/favicon.ico?15dce0ab5c5a2200","type":"image/x-icon","sizes":"64x64"}],["$","$L1a","11",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$7"}},"a":"$@1c","u":"$@1d","b":"GQjQ2sclfLD9GukA0EQNq"}
+14:null
+1d:true
+7:300
+7:C
+1c:0
+5:"$undefined"
+1b:"$undefined"
+15:"$undefined"

@@ -1,0 +1,29 @@
+2:"$Sreact.fragment"
+3:I[1444,[],""]
+4:I[7906,[],""]
+b:"static/chunks/77-df3b6ff0cf6f3e22.js"
+c:"static/chunks/app/egitim/masalda-bir-gun/page-124ed26019e635c2.js"
+d:I[3077,["77","$b","745","$c"],""]
+e:I[1777,[],"OutletBoundary"]
+f:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[1777,[],"$12"]
+14:"MetadataBoundary"
+15:I[1777,[],"$14"]
+16:I[5700,[],"IconMark"]
+6:X
+6:C
+7:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","main",null,{"className":"mx-auto max-w-2xl px-5 py-16","children":[["$","meta",null,{"httpEquiv":"refresh","content":"0; url=../merakli-tohumda-bir-gun/"}],["$","$Ld",null,{"href":"/egitim/merakli-tohumda-bir-gun/","className":"underline","children":"Meraklı Tohum’da bir günü keşfedin"}]]}],null,["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$7"}}]]
+8:[["children",{"s":"masalda-bir-gun","h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
+1:[["children",{"s":"egitim","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Meraklı Tohum Anaokulu"}],["$","meta","1",{"name":"description","content":"Meraklı Tohum Anaokulunda 3–6 yaş çocuklar oyunla öğrenir, merakla keşfeder ve birlikte büyür."}],["$","meta","2",{"name":"robots","content":"noindex, follow"}],["$","meta","3",{"property":"og:title","content":"Meraklı Tohum Anaokulu"}],["$","meta","4",{"property":"og:description","content":"Meraklı Tohum Anaokulunda 3–6 yaş çocuklar oyunla öğrenir, merakla keşfeder ve birlikte büyür."}],["$","meta","5",{"property":"og:site_name","content":"Meraklı Tohum Anaokulu"}],["$","meta","6",{"property":"og:locale","content":"tr_TR"}],["$","meta","7",{"property":"og:type","content":"website"}],["$","meta","8",{"name":"twitter:card","content":"summary"}],["$","meta","9",{"name":"twitter:title","content":"Meraklı Tohum Anaokulu"}],["$","meta","10",{"name":"twitter:description","content":"Meraklı Tohum Anaokulunda 3–6 yaş çocuklar oyunla öğrenir, merakla keşfeder ve birlikte büyür."}],["$","link","11",{"rel":"icon","href":"/favicon.ico?15dce0ab5c5a2200","type":"image/x-icon","sizes":"64x64"}],["$","$L16","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$7"}},"a":"$@18","u":"$@19","b":"GQjQ2sclfLD9GukA0EQNq"}
+10:null
+19:true
+7:300
+7:C
+18:0
+9:"$undefined"
+5:"$undefined"
+17:"$undefined"
+11:"$undefined"
